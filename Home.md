@@ -9,7 +9,9 @@ SourceClear is available at no cost, and enables developers to identify what ope
 
 Connect SourceClear to your repos with our CLI, SCM agent or through your existing build tools using our native plugins for Maven, Gradle, Jenkins and Travis CI.  Installing our agent is a simple curl command.
 
-`curl -sS https://download.srcclr.com/scm/install | bash`
+`
+curl -sS https://download.srcclr.com/scm/install | bash
+`
 
 Your source code never leaves your network, and your scan results are always encrypted when being transmitted and stored.
 
