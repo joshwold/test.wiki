@@ -1,15 +1,3 @@
-INTRO BLURB
-
-Free security for your open source libraries
-
-
-URL FOR OAUTH INSTALLATION
-
-Waiting on dev
-
-
-PAGE CONTENT
-
 At no cost, SourceClear discovers which open source libraries are in use, all dependencies, where they came from, how they are licensed and most importantly, if they have any vulnerabilities.  We then equip your team with the required fix information for each.
 
 Our vulnerability data ensures that you’ll find better targeted vulnerabilities because we continually scan millions of open source libraries for vulnerabilities not always disclosed in public vulnerability databases.
