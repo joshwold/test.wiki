@@ -1,4 +1,4 @@
-# Free Security for Open Source Libraries
+Free security for your open source libraries
 
 At no cost, SourceClear discovers which open source libraries are in use, all dependencies, where they came from, how they are licensed and most importantly, if they have any vulnerabilities.  We then equip your team with the required fix information for each.
 
