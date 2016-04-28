@@ -8,7 +8,7 @@ Our vulnerability data ensures that you’ll find better targeted vulnerabilitie
 
 #### Automated scanning via integrations with Github or your build tools
 
-![Connect to github](https://github_installation.jpg)
+![Connect to github](https://github.com/joshwold/test/blob/master/github_installation.jpg)
 
 Automate security scanning by connecting SourceClear to your repos (such as Github) or to your build tools such as Maven, Gradle, Jenkins and Travis CI.  Scans can also be run on-demand via CLI.  Your source code never leaves your network, and results are always encrypted.
 
@@ -27,7 +27,7 @@ Completing your first scan is a two step process:
 
 #### Discover everything possible about the libraries in your code
 
-![Open source library analysis](https://security_dashboard.jpg)
+![Open source library analysis](https://github.com/joshwold/test/blob/master/security_dashboard.jpg)
 
 Run your automated or on-demand analysis against repos, branches, tags or any combination to discover:
 
@@ -43,7 +43,7 @@ Run your automated or on-demand analysis against repos, branches, tags or any co
 
 #### Spend your time fixing the issues that matter using method level analysis
 
-![Eliminate security vulnerabilities](https://eliminate_vulneraiblities.jpg)
+![Eliminate security vulnerabilities](https://github.com/joshwold/test/blob/master/eliminate_vulneraiblities.jpg)
 
 A library might be vulnerable, but you may not be exposed. Our method-level analysis helps you focus on issues that actually matter.
 
@@ -54,8 +54,11 @@ Get concise, actionable guidance including technical tear-downs, validation code
 
 #### We track millions of libraries to find all digital traces of vulnerabilities
 
-Public vulnerability databases contain a small fraction of the vulnerabilities that exist in world’s open-source libraries.  Relying solely on public databases exposes you to real risks
+Public vulnerability databases contain a small fraction of the vulnerabilities that exist in world’s open-source libraries.  Relying solely on public databases exposes you to real risks.  
+
 
 To build the most comprehensive vulnerability data possible, we supplement public databases with data we extract from the millions of projects that we sync, track and analyze.  Using some nifty data science on code analysis, code commits, issues, logs and more we compile the world’s most comprehensive database  of open source vulnerabilities.  
 
 
+    
+   
