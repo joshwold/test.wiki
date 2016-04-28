@@ -1,10 +1,20 @@
+INTRO BLURB
+
 Free security for your open source libraries
+
+
+URL FOR OAUTH INSTALLATION
+
+Waiting on dev
+
+
+PAGE CONTENT
 
 At no cost, SourceClear discovers which open source libraries are in use, all dependencies, where they came from, how they are licensed and most importantly, if they have any vulnerabilities.  We then equip your team with the required fix information for each.
 
 Our vulnerability data ensures that you’ll find better targeted vulnerabilities because we continually scan millions of open source libraries for vulnerabilities not always disclosed in public vulnerability databases.
 
-## Connect to your code or builds
+## Security connected to your code or builds
 
 #### Automated scanning via integrations with Github or your build tools
 
@@ -54,11 +64,8 @@ Get concise, actionable guidance including technical tear-downs, validation code
 
 #### We track millions of libraries to find all digital traces of vulnerabilities
 
-Public vulnerability databases contain a small fraction of the vulnerabilities that exist in world’s open-source libraries.  Relying solely on public databases exposes you to real risks.  
-
+Public vulnerability databases contain a small fraction of the vulnerabilities that exist in world’s open-source libraries.  Relying solely on public databases exposes you to real risks.
 
 To build the most comprehensive vulnerability data possible, we supplement public databases with data we extract from the millions of projects that we sync, track and analyze.  Using some nifty data science on code analysis, code commits, issues, logs and more we compile the world’s most comprehensive database  of open source vulnerabilities.  
 
 
-    
-   
