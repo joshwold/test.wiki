@@ -23,7 +23,7 @@ Completing your first scan is a two step process:
 
 #### Discover everything possible about the libraries in your code
 
-![Open source library analysis](https://github.com/joshwold/test/blob/master/eliminate_vulneraiblities.jpg)
+![Eliminate security vulnerabilities](https://github.com/joshwold/test/blob/master/security_vulnerabilities.jpg)
 
 Run automated or on-demand analysis against repos, branches, tags or any combination to discover:
 
@@ -39,7 +39,7 @@ Run automated or on-demand analysis against repos, branches, tags or any combina
 
 #### Spend your time fixing the issues that matter using method level analysis
 
-![Eliminate security vulnerabilities](https://github.com/joshwold/test/blob/master/security_vulnerabilities.jpg)
+![Open source library analysis](https://github.com/joshwold/test/blob/master/eliminate_vulneraiblities.jpg)
 
 A library might be vulnerable, but you may not be exposed. Our method-level analysis helps you focus on issues that actually matter.
 
